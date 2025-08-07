@@ -42,9 +42,7 @@ const emergencyTechniques = [
 export const Step6Fear: React.FC<FormStepProps<Step6Data>> = ({
   data,
   onNext,
-  onPrevious,
-  isFirstStep,
-  isLastStep
+  onPrevious
 }) => {
   const [customEvidence, setCustomEvidence] = useState('');
   const [breathingActive, setBreathingActive] = useState(false);

@@ -1,3 +1,4 @@
+/* eslint-disable @typescript-eslint/no-explicit-any */
 import { motion } from 'framer-motion';
 import { useForm } from 'react-hook-form';
 import { Target, Calendar, Lightbulb, TrendingUp } from 'lucide-react';
@@ -44,11 +45,9 @@ const sampleReprogramming = [
 export const Step4Fear: React.FC<FormStepProps<Step4Data>> = ({
   data,
   onNext,
-  onPrevious,
-  isFirstStep,
-  isLastStep
+  onPrevious
 }) => {
-  const { handleSubmit, watch, setValue, formState: { errors } } = useForm<Step4Data>({
+  const { handleSubmit, watch, setValue } = useForm<Step4Data>({
     defaultValues: {
       minimumViableAction: data.minimumViableAction || '',
       gradualExposureProtocol: data.gradualExposureProtocol || {

@@ -1,7 +1,7 @@
 import { motion } from 'framer-motion';
 import { useState, useEffect } from 'react';
 import { useParams, useNavigate } from 'react-router-dom';
-import { Download, Home, Trophy, CheckCircle, ArrowLeft, Share2 } from 'lucide-react';
+import { Download, Home, Trophy, CheckCircle, Share2 } from 'lucide-react';
 import { Card, Button } from '../../components/ui';
 import { getPlaybookById } from '../../data/playbooks';
 import { generatePDF } from '../../utils/pdfGenerator';
@@ -68,7 +68,7 @@ Um sistema completo para transformar medos em conquistas na carreira tech.
           text: shareText,
           url: window.location.origin
         });
-      } catch (error) {
+      } catch {
         // User cancelled or share failed, fallback to clipboard
         copyToClipboard(shareText);
       }

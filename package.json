@@ -7,7 +7,8 @@
     "dev": "vite",
     "build": "tsc -b && vite build",
     "lint": "eslint .",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "deploy": "yarn build && aws s3 sync ./dist s3://playbook-project --delete && aws cloudfront create-invalidation --distribution-id E3CDW1BA64H3EM --paths '/*'"
   },
   "dependencies": {
     "@types/react-router-dom": "^5.3.3",

@@ -36,9 +36,7 @@ const commonSituations = [
 
 export const Step1Fear: React.FC<FormStepProps<Step1Data>> = ({
   data,
-  onNext,
-  isFirstStep,
-  isLastStep
+  onNext
 }) => {
   const [customSituation, setCustomSituation] = useState('');
   const { handleSubmit, register, watch, setValue, formState: { errors } } = useForm<Step1Data>({

@@ -43,13 +43,11 @@ export const Step2Fear: React.FC<FormStepProps<Step2Data>> = ({
   data,
   onNext,
   onPrevious,
-  isFirstStep,
-  isLastStep
 }) => {
   const [customConsequence, setCustomConsequence] = useState('');
   const [customOpportunity, setCustomOpportunity] = useState('');
   
-  const { handleSubmit, watch, setValue, register, formState: { errors } } = useForm<Step2Data>({
+  const { handleSubmit, watch, setValue } = useForm<Step2Data>({
     defaultValues: {
       negativeConsequences: data.negativeConsequences || [],
       lostOpportunities: data.lostOpportunities || [],

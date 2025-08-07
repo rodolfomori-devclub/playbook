@@ -101,7 +101,7 @@ export const HeroSection: React.FC = () => {
             { icon: Target, label: 'Foco', color: 'text-devclub-primary' },
             { icon: Zap, label: 'Ação', color: 'text-devclub-secondary' },
             { icon: Rocket, label: 'Evolução', color: 'text-devclub-accent' }
-          ].map((item, index) => (
+          ].map((item) => (
             <motion.div
               key={item.label}
               className="flex flex-col items-center space-y-2"

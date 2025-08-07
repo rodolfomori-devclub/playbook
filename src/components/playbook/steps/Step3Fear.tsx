@@ -22,11 +22,9 @@ const reflectionQuestions = [
 export const Step3Fear: React.FC<FormStepProps<Step3Data>> = ({
   data,
   onNext,
-  onPrevious,
-  isFirstStep,
-  isLastStep
+  onPrevious
 }) => {
-  const { handleSubmit, watch, setValue, formState: { errors } } = useForm<Step3Data>({
+  const { handleSubmit, watch, setValue } = useForm<Step3Data>({
     defaultValues: {
       factOrAssumption: data.factOrAssumption || '',
       worstScenarioRealistic: data.worstScenarioRealistic || '',

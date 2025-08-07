@@ -43,13 +43,11 @@ const sampleRewards = [
 export const Step5Fear: React.FC<FormStepProps<Step5Data>> = ({
   data,
   onNext,
-  onPrevious,
-  isFirstStep,
-  isLastStep
+  onPrevious
 }) => {
   const [customMetric, setCustomMetric] = useState('');
   
-  const { handleSubmit, watch, setValue, formState: { errors } } = useForm<Step5Data>({
+  const { handleSubmit, watch, setValue } = useForm<Step5Data>({
     defaultValues: {
       accountabilityPartner: data.accountabilityPartner || {
         name: '',

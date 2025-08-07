@@ -1,7 +1,7 @@
 import { motion } from 'framer-motion';
 import { useState } from 'react';
 import { useForm } from 'react-hook-form';
-import { Calendar, Trophy, Target, CheckCircle, Star } from 'lucide-react';
+import { Calendar, Trophy, CheckCircle, Star } from 'lucide-react';
 import { Card, Button, Input } from '../../ui';
 import type { FormStepProps } from '../../../types';
 
@@ -47,9 +47,7 @@ const successIndicators = [
 export const Step7Fear: React.FC<FormStepProps<Step7Data>> = ({
   data,
   onNext,
-  onPrevious,
-  isFirstStep,
-  isLastStep
+  onPrevious
 }) => {
   const [userCommitment, setUserCommitment] = useState({
     name: '',
@@ -57,7 +55,7 @@ export const Step7Fear: React.FC<FormStepProps<Step7Data>> = ({
     promises: [] as string[]
   });
   
-  const { handleSubmit, watch, setValue } = useForm<Step7Data>({
+  const { handleSubmit, setValue } = useForm<Step7Data>({
     defaultValues: {
       weeklyReviews: data.weeklyReviews || [],
       victories: data.victories || [],
